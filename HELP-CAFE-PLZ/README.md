@@ -1,63 +1,33 @@
-# StudySpot — iOS App
 
-A cute doodle-aesthetic iOS app that helps you find the perfect cafe or study spot,
-powered by OpenStreetMap (free, no key) and the Gemini AI free tier.
 
----
+# HELP-CAFE-PLZ
 
-## Features
-- **Discover** — Find cafes, libraries, and study spots near you via OpenStreetMap (100% free)
-- **Filter** — By WiFi, parking, outdoor seating, wheelchair access, transport mode, distance
-- **Map + List** — Toggle between map pins and a card list view
-- **My Notes** — Write personal notes about spots: drink ordered, ratings (1–10), tags, date
-- **Ask AI** — Chat with a Gemini-powered agent that reads your notes and recommends spots
-- **Saved** — Bookmark your favorite spots
+HELP-CAFE-PLZ is a US-centric coffee shop and cafe discovery app focused on helping users find curated, high-quality coffee spots. The app blends user-driven ratings, notes, and favorites with a clean, modular interface—making it easy to discover, log, and remember the best places for coffee. Designed for easy expansion, it lays the groundwork for future explainable AI (XAI) recommendations and personalized spot curation.
 
----
+## Features & Core Goals
+- **Curated Discovery**: Find the best coffee shops and cafes by state and city, with a focus on quality and user curation.
+- **Personal Logging**: Log drinks, add notes, and rate shops and menu items to build your own coffee journey.
+- **Favorites & Pinning**: Save and pin your favorite spots for quick access and trip planning.
+- **Modular, Theme-Driven UI**: Enjoy a clean, customizable interface that’s easy to expand and restyle.
+- **Future-Ready AI**: Built for future explainable AI (XAI) recommendations, so you’ll get smarter, more personalized suggestions as the app evolves.
 
-## APIs Used (All Free)
+## Getting Started
+1. Clone this repo: `git clone https://github.com/IsaganiJulian/HELP-CAFE-PLZ.git`
+2. Open in VS Code
+3. Follow the project outline in `PROJECT_OUTLINE.md`
 
-| Service | Cost | Sign-up |
-|---|---|---|
-| OpenStreetMap Overpass API | Free, no key | None |
-| Google Gemini API (gemini-2.0-flash) | Free tier: 1,500 req/day | Google account only |
-| Apple MapKit | Free | Apple Developer account |
+## Project Outline
+- **Models**: Core data models (CoffeeShopModel, MenuItem, UserDrinkPreference, FilterPreferences)
+- **ViewModels**: State and logic for each screen (Discovery, Detail, Saved/Favorites)
+- **Views**: SwiftUI screens and modular components (Discovery, Shop Detail, Saved/Favorites)
+- **Services**: Data fetching (Overpass API), AI (Gemini), location, and notes repository
+- **Design**: Theme and style files for a consistent, modern look
 
----
+## Contributing
+Pull requests and issues are welcome!
 
-## Setup Instructions
-
-### Step 1 — Get your free Gemini API key
-
-1. Go to **https://aistudio.google.com/app/apikey**
-2. Sign in with your Google account
-3. Click **"Create API key"**
-4. Copy the key
-
-### Step 2 — Create the Xcode project
-
-1. Open **Xcode** (14.0 or later)
-2. **File → New → Project**
-3. Choose **iOS → App**
-4. Set:
-   - **Product Name**: `StudySpot`
-   - **Bundle Identifier**: `com.yourname.studyspot` (or anything you like)
-   - **Interface**: SwiftUI
-   - **Language**: Swift
-   - **Storage**: None (we handle SwiftData ourselves)
-5. **Uncheck** "Include Tests" (optional)
-6. Save the project somewhere — the default location is fine
-
-### Step 3 — Add the source files
-
-1. In Xcode's project navigator, **delete** the default `ContentView.swift` and `StudySpotApp.swift` that Xcode created
-2. Right-click the `StudySpot` group → **Add Files to "StudySpot"**
-3. Navigate to `/Users/isaganijulian/StudySpot/StudySpot/`
-4. Select **all files and folders**, make sure **"Create groups"** is selected, then click **Add**
-
-The folder structure you're adding:
-```
-StudySpot/
+## License
+MIT
 ├── StudySpotApp.swift
 ├── ContentView.swift
 ├── Design/
